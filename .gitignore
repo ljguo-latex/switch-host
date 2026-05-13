@@ -1,0 +1,19 @@
+# Xcode build artifacts
+SwitchHost.xcodeproj/xcuserdata/
+SwitchHost.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# macOS
+.DS_Store
+*.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Build script output (redirected to /tmp, but just in case)
+*.app
+*.zip
+*.dmg
